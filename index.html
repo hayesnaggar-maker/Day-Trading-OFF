@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Day Trading Playbook</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+  <div class="bg-grid"></div>
+
+  <header class="hero">
+    <nav class="nav">
+      <div class="logo">Day Trading Playbook</div>
+      <div class="nav-links">
+        <a href="#types">Types</a>
+        <a href="#bullbear">Bull vs Bear</a>
+        <a href="#strategies">Strategies</a>
+        <a href="#brokers">Brokers</a>
+      </div>
+      <a class="cta" href="https://www.ig.com/en/trading-strategies/how-to-create-a-successful-trading-plan-181210" target="_blank" rel="noopener">Build a Plan</a>
+    </nav>
+
+    <div class="hero-content">
+      <div>
+        <p class="eyebrow">Intraday edge, explained clearly</p>
+        <h1>Day trading made visual: structures, setups, and execution.</h1>
+        <p class="lead">
+          Learn how active traders read bullish and bearish markets, spot high-probability
+          setups, and execute with disciplined risk. Everything here is educational-not financial advice.
+        </p>
+        <div class="hero-actions">
+          <button class="primary">Start with Market Structure</button>
+          <button class="ghost">See Strategy Checklist</button>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h3>Session Focus</h3>
+        <div class="pill-row">
+          <span class="pill">Pre-market plan</span>
+          <span class="pill">Key levels</span>
+          <span class="pill">Trend bias</span>
+          <span class="pill">Risk rules</span>
+        </div>
+        <div class="stat-grid">
+          <div>
+            <p class="stat">1-5 min</p>
+            <p class="stat-label">Execution windows</p>
+          </div>
+          <div>
+            <p class="stat">2-3</p>
+            <p class="stat-label">High-quality setups</p>
+          </div>
+          <div>
+            <p class="stat">1%</p>
+            <p class="stat-label">Max risk per trade</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="types">
+      <div class="section-header">
+        <h2>Types of Day Trading</h2>
+        <p>Each style has its own rhythm, risk profile, and best market conditions.</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Scalp Trading</h3>
+          <p>Very short holds. Targets small moves around liquidity zones and spreads.</p>
+          <ul>
+            <li>Best in high-volume sessions</li>
+            <li>Needs tight stops and quick exits</li>
+            <li>Tools: Level 2, time & sales</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Momentum Trading</h3>
+          <p>Rides strong moves after catalysts or breakouts with volume confirmation.</p>
+          <ul>
+            <li>Follow the trend, don't fade it</li>
+            <li>Scale out at key extensions</li>
+            <li>Tools: VWAP, 9/20 EMA</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Breakout Trading</h3>
+          <p>Enters when price leaves a range and retests a key level.</p>
+          <ul>
+            <li>Look for compression + volume spike</li>
+            <li>Wait for retest to reduce false breaks</li>
+            <li>Tools: ATR, volume profile</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Range Trading</h3>
+          <p>Buys support and sells resistance in sideways markets.</p>
+          <ul>
+            <li>Use clear horizontal levels</li>
+            <li>Fade extremes, not the middle</li>
+            <li>Tools: RSI, pivot points</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>News / Catalyst Trading</h3>
+          <p>Trades volatility created by earnings, economic data, or headlines.</p>
+          <ul>
+            <li>Plan both bullish & bearish scenarios</li>
+            <li>Expect wider spreads</li>
+            <li>Tools: news calendar, alerts</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Swing Trading</h3>
+          <p>Holds positions for days to weeks using higher timeframes.</p>
+          <ul>
+            <li>Aligns with daily/weekly trend</li>
+            <li>Uses wider stops</li>
+            <li>Tools: daily levels, 20/50 MA</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="bullbear">
+      <div class="section-header">
+        <h2>Bullish vs Bearish Markets (TradingView Examples)</h2>
+        <p>Use structure to identify who is in control: buyers or sellers.</p>
+      </div>
+      <div class="split">
+        <div class="media-card">
+          <img src="https://s3.tradingview.com/snapshots/a/adikUyRq.png" alt="TradingView chart showing bullish market structure" />
+          <div class="media-body">
+            <h3>Bullish Market</h3>
+            <p>
+              Higher highs (HH) and higher lows (HL). Buyers defend prior support and push new highs.
+              Wait for pullbacks to support before entering.
+            </p>
+          </div>
+        </div>
+        <div class="media-card">
+          <img src="https://s3.tradingview.com/snapshots/z/Z5bcR97u.png" alt="TradingView chart showing bearish market structure" />
+          <div class="media-body">
+            <h3>Bearish Market</h3>
+            <p>
+              Lower highs (LH) and lower lows (LL). Sellers control rallies and break support.
+              Look for failed retests and breakdowns.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="strategies">
+      <div class="section-header">
+        <h2>How to Perform Key Strategies</h2>
+        <p>Step-by-step execution guides for the most common day trading setups.</p>
+      </div>
+      <div class="strategy-grid">
+        <article class="strategy">
+          <h3>Support & Resistance</h3>
+          <ol>
+            <li>Mark daily/4H highs, lows, and consolidation zones.</li>
+            <li>Wait for price to approach a level with slowing momentum.</li>
+            <li>Confirm with candle rejection or volume shift.</li>
+            <li>Enter near the level, stop beyond it, target next zone.</li>
+          </ol>
+        </article>
+        <article class="strategy">
+          <h3>Breakout Trading</h3>
+          <ol>
+            <li>Identify a tight range or triangle with rising volume.</li>
+            <li>Set alerts above resistance / below support.</li>
+            <li>Enter on breakout, then add on the retest.</li>
+            <li>Stop inside the range; target measured move.</li>
+          </ol>
+        </article>
+        <article class="strategy">
+          <h3>Trend Pullback</h3>
+          <ol>
+            <li>Confirm the higher timeframe trend direction.</li>
+            <li>Wait for price to pull back to VWAP or 9/20 EMA.</li>
+            <li>Look for a bullish/bearish reversal candle.</li>
+            <li>Enter with trend, stop below/above swing.</li>
+          </ol>
+        </article>
+        <article class="strategy">
+          <h3>VWAP Mean Reversion</h3>
+          <ol>
+            <li>Find extended moves 2-3 ATR away from VWAP.</li>
+            <li>Wait for momentum to stall and volume to fade.</li>
+            <li>Enter toward VWAP, take profit near VWAP line.</li>
+            <li>Cut if price continues to expand away.</li>
+          </ol>
+        </article>
+        <article class="strategy">
+          <h3>Risk & Position Sizing</h3>
+          <ol>
+            <li>Risk a fixed % of account per trade (ex: 0.5-1%).</li>
+            <li>Define stop distance before entry.</li>
+            <li>Calculate share size = risk / stop size.</li>
+            <li>Always journal outcomes and rules followed.</li>
+          </ol>
+        </article>
+        <article class="strategy">
+          <h3>Opening Range Breakout</h3>
+          <ol>
+            <li>Mark the first 5-15 minute high/low.</li>
+            <li>Trade only in the direction of higher timeframe bias.</li>
+            <li>Enter on break with volume confirmation.</li>
+            <li>Stop inside the range; scale at 1R / 2R.</li>
+          </ol>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <h2>Daily Trading Checklist</h2>
+        <p>A tight routine keeps you consistent and protects your capital.</p>
+      </div>
+      <div class="checklist">
+        <div class="check-card">
+          <h4>Pre-market</h4>
+          <p>Review news, mark key levels, identify 3-5 watchlist names.</p>
+        </div>
+        <div class="check-card">
+          <h4>Plan</h4>
+          <p>Define trend bias, entry triggers, invalidation, and targets.</p>
+        </div>
+        <div class="check-card">
+          <h4>Execute</h4>
+          <p>Wait for your setup. No trade is better than a bad trade.</p>
+        </div>
+        <div class="check-card">
+          <h4>Review</h4>
+          <p>Screenshot entries, log emotions, note adherence to rules.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="learn">
+      <div class="section-header">
+        <h2>Where to Learn</h2>
+        <p>Start with structured lessons, then practice on a simulator before risking capital.</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Day Trading Education Playlist</h3>
+          <p>Step-by-step videos covering market structure, setups, and execution basics.</p>
+          <a class="broker-link" href="https://www.youtube.com/playlist?list=PLKE_22Jx497twaT62Qv9DAiagynP4dAYV" target="_blank" rel="noopener">Watch the playlist</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="brokers">
+      <div class="section-header">
+        <h2>Top 5 Brokers + How to Set One Up</h2>
+        <p>Choose based on execution quality, platform tools, and fees. Then follow a clean setup process.</p>
+      </div>
+      <div class="broker-grid">
+        <article class="broker">
+          <h3>Fidelity</h3>
+          <p class="broker-note">Solid all-around platform with research and low costs.</p>
+          <a class="broker-link" href="https://www.fidelity.com/trading/the-fidelity-account" target="_blank" rel="noopener">Open a Fidelity account</a>
+          <ol>
+            <li>Choose the account type that matches your goals.</li>
+            <li>Fill out the online application and verify identity.</li>
+            <li>Link a bank and fund the account.</li>
+          </ol>
+        </article>
+        <article class="broker">
+          <h3>Charles Schwab</h3>
+          <p class="broker-note">Large broker with robust tools and strong support.</p>
+          <a class="broker-link" href="https://www.schwab.com/resource/open-a-schwab-one-brokerage-account" target="_blank" rel="noopener">Open a Schwab account</a>
+          <ol>
+            <li>Apply online for a Schwab One brokerage account.</li>
+            <li>Complete the application and disclosures.</li>
+            <li>Fund the account and enable trading permissions.</li>
+          </ol>
+        </article>
+        <article class="broker">
+          <h3>TradeStation</h3>
+          <p class="broker-note">Advanced platform favored by active traders.</p>
+          <a class="broker-link" href="https://www.tradestation.com/accounts/" target="_blank" rel="noopener">Open a TradeStation account</a>
+          <ol>
+            <li>Review account types and select the right one.</li>
+            <li>Open the account and submit required info.</li>
+            <li>Fund the account and start trading.</li>
+          </ol>
+        </article>
+        <article class="broker">
+          <h3>E*TRADE</h3>
+          <p class="broker-note">Good balance of tools, education, and usability.</p>
+          <a class="broker-link" href="https://us.etrade.com/what-we-offer/our-accounts/brokerage-account" target="_blank" rel="noopener">Open an E*TRADE account</a>
+          <ol>
+            <li>Provide your personal details for identity verification.</li>
+            <li>Submit any requested documents.</li>
+            <li>Fund via electronic transfer, check, or wire.</li>
+          </ol>
+        </article>
+        <article class="broker">
+          <h3>Webull</h3>
+          <p class="broker-note">Mobile-first with low-cost trading and charts.</p>
+          <a class="broker-link" href="https://www.webull.com/help/faq/622-Opening-my-account" target="_blank" rel="noopener">Open a Webull account</a>
+          <ol>
+            <li>Sign up and choose the account type.</li>
+            <li>Complete the application prompts.</li>
+            <li>Fund after approval and start trading.</li>
+          </ol>
+        </article>
+      </div>
+    </section>
+
+    <section class="section final">
+      <div>
+        <h2>Build a repeatable edge</h2>
+        <p>Pick one strategy, one market, and one timeframe. Master it with process and discipline.</p>
+      </div>
+      <a class="primary" href="https://www.ig.com/en/trading-strategies/how-to-create-a-successful-trading-plan-181210" target="_blank" rel="noopener">Download the Free Plan Template</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Educational content only. Not financial advice.</p>
+  </footer>
+</body>
+</html>
